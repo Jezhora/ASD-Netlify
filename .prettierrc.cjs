@@ -1,0 +1,26 @@
+/** @type {import("prettier").Config} */
+module.exports = {
+  semi: true,
+  singleQuote: true,
+  jsxSingleQuote: false,
+  bracketSpacing: true,
+  trailingComma: 'all',
+  printWidth: 85,
+  tabWidth: 2,
+  arrowParens: 'always',
+  singleAttributePerLine: true,
+  endOfLine: 'lf',
+  importOrder: [
+    '^(next|react|react-dom)$',
+    'THIRD_PARTY_MODULES',
+    '^@/shared/(.*)$',
+    '^@/entities/(.*)$',
+    '^@/features/(.*)$',
+    '^@/widgets/(.*)$',
+    '^[./]',
+    '(.scss)$',
+  ],
+  importOrderSeparation: true,
+  importOrderSortSpecifiers: true,
+  plugins: ['@trivago/prettier-plugin-sort-imports', 'prettier-plugin-tailwindcss'],
+};
