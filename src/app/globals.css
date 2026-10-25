@@ -1,101 +1,32 @@
 @import 'tailwindcss';
 @config '../../tailwind.config.ts';
 
-@custom-variant dark (&:is(.dark *));
-
 html {
   scrollbar-gutter: stable;
 }
 
 :root {
   --app-primary: #ffffff;
-  --app-secondary: #f5f5ff;
-  --app-primaryBlue: #7b79a6;
-  --app-primaryBlueLight: #bbbbe3;
-  --app-blueLight: #a7a5cd;
-  --app-accent: #ee883d;
-  --app-accentLight: #ee873d0f;
+  --app-secondary: #005142;
+  --app-tertiary: #0c2822;
+  --app-borderColor: #c4e3d7;
+  --app-borderSecondary: #1a4a3f;
+  --app-borderTertiary: #e0e0e0;
 
-  --app-primaryText: #26252d;
-  --app-secondaryText: #64748b;
-  --app-lightText: #ffffff;
-  --app-priceText: #ee883d;
+  --app-primaryText: #0c2822;
+  --app-secondaryText: #005142;
+  --app-lightText: #0c2822;
+  --app-tertiaryText: #82f7d8;
+  --app-headerText: #2d4940;
 
-  --shadow-hard: 0px 9.1px 12.14px -3.03px rgba(37, 37, 37, 0.216);
-  --shadow-soft: 1px 4px 8px 0 rgba(37, 37, 37, 0.08);
-
-  --background: oklch(1 0 0);
-  --foreground: oklch(0.145 0 0);
-  --card: oklch(1 0 0);
-  --card-foreground: oklch(0.145 0 0);
-  --popover: oklch(1 0 0);
-  --popover-foreground: oklch(0.145 0 0);
-  --primary: oklch(0.205 0 0);
-  --primary-foreground: oklch(0.985 0 0);
-  --secondary: oklch(0.97 0 0);
-  --secondary-foreground: oklch(0.205 0 0);
-  --muted: oklch(0.97 0 0);
-  --muted-foreground: oklch(0.556 0 0);
-  --accent: oklch(0.97 0 0);
-  --accent-foreground: oklch(0.205 0 0);
-  --destructive: oklch(0.577 0.245 27.325);
-  --destructive-foreground: oklch(0.577 0.245 27.325);
-  --border: oklch(0.922 0 0);
-  --input: oklch(0.922 0 0);
-  --ring: oklch(0.708 0 0);
-  --radius: 0.625rem;
-}
-
-.dark {
-  --app-primary: #32313c;
-  --app-secondary: #26252d;
-  --app-primaryText: #e5e5e5;
-  --app-secondaryText: #a1a1aa;
-  --app-lightText: #e5e5e5;
-
-  --background: oklch(0.145 0 0);
-  --foreground: oklch(0.985 0 0);
-  --card: oklch(0.145 0 0);
-  --card-foreground: oklch(0.985 0 0);
-  --popover: oklch(0.145 0 0);
-  --popover-foreground: oklch(0.985 0 0);
-  --primary: oklch(0.985 0 0);
-  --primary-foreground: oklch(0.205 0 0);
-  --secondary: oklch(0.269 0 0);
-  --secondary-foreground: oklch(0.985 0 0);
-  --muted: oklch(0.269 0 0);
-  --muted-foreground: oklch(0.708 0 0);
-  --accent: oklch(0.269 0 0);
-  --accent-foreground: oklch(0.985 0 0);
-  --destructive: oklch(0.396 0.141 25.723);
-  --destructive-foreground: oklch(0.637 0.237 25.331);
-  --border: oklch(0.269 0 0);
-  --input: oklch(0.269 0 0);
-  --ring: oklch(0.439 0 0);
+  --shadow-light: 0px 1px 2px 0px #0000000d;
+  --shadow-soft: 0px 2px 4px -2px #0000001a;
+  --shadow-hard: 0px 4px 6px -1px #0000001a;
+  --backdrop-filter: blur(4px);
+  --backdrop-filterHeader: blur(12px);
+  --page-width: 1280px;
 }
 
 @theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --color-card: var(--card);
-  --color-card-foreground: var(--card-foreground);
-  --color-popover: var(--popover);
-  --color-popover-foreground: var(--popover-foreground);
-  --color-primary: var(--primary);
-  --color-primary-foreground: var(--primary-foreground);
-  --color-secondary: var(--secondary);
-  --color-secondary-foreground: var(--secondary-foreground);
-  --color-muted: var(--muted);
-  --color-muted-foreground: var(--muted-foreground);
-  --color-accent: var(--accent);
-  --color-accent-foreground: var(--accent-foreground);
-  --color-destructive: var(--destructive);
-  --color-destructive-foreground: var(--destructive-foreground);
-  --color-border: var(--border);
-  --color-input: var(--input);
-  --color-ring: var(--ring);
-  --radius-sm: calc(var(--radius) - 4px);
-  --radius-md: calc(var(--radius) - 2px);
-  --radius-lg: var(--radius);
-  --radius-xl: calc(var(--radius) + 4px);
+  --max-width-page: var(--page-width);
 }

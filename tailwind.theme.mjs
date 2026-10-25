@@ -1,26 +1,23 @@
 export const COLORS = {
   appPrimary: 'var(--app-primary)',
   appSecondary: 'var(--app-secondary)',
-  appAccent: 'var(--app-accent)',
-  accentLight: 'var(--app-accentLight)',
-  primaryDark: '#26252D',
-  darkLight: '#32313C',
-  primaryBlue: 'var(--app-primaryBlue)',
-  primaryBlueLight: 'var(--app-primaryBlueLight)',
-  blueLight: 'var(--app-blueLight)',
-  secondDark: '#0f172a99',
-  secondDarkAccent: '#334155',
-
-  textLight: 'var(--app-lightText)',
+  appTertiary: 'var(--app-tertiary)',
+  appBorderColor: 'var(--app-borderColor)',
+  appBorderSecondary: 'var(--app-borderSecondary)',
+  appBorderTertiary: 'var(--app-borderTertiary)',
+  textTertiary: 'var(--app-tertiaryText)',
   textPrimary: 'var(--app-primaryText)',
   textSecondary: 'var(--app-secondaryText)',
-  textPrice: 'var(--app-priceText)',
-  textLightDark: '#64748b',
+  textTertiary: 'var(--app-tertiaryText)',
+  textHeader: 'var(--app-headerText)',
 };
 
 export const SHADOW = {
-  hard: 'var(--shadow-hard)',
-  soft: 'var(--shadow-soft)',
+  shadowLight: 'var(--shadow-light)',
+  shadowSoft: 'var(--shadow-soft)',
+  shadowHard: 'var(--shadow-hard)',
+  backdropFilter: 'var(--backdrop-filter)',
+  backdropFilterHeader: 'var(--backdrop-filterHeader)',
 };
 
 export const BORDER = {

@@ -1,0 +1,22 @@
+import { PAGES } from '@/shared/config/pages-url.config';
+
+export type HeaderLink = {
+  href: string;
+  label: string;
+};
+
+export const headerNavigation = [
+  { href: PAGES.CATALOG, label: 'Каталог запчастей' },
+  { href: PAGES.DELIVERY, label: 'Оплата и доставка' },
+  { href: PAGES.CONTACTS, label: 'Контакты' },
+] as const satisfies readonly HeaderLink[];
+
+export const headerAccountLink = {
+  href: PAGES.ACCOUNT,
+  label: 'Онлайн заказ / Кабинет',
+} as const satisfies HeaderLink;
+
+export const headerCartLink = {
+  href: PAGES.CART,
+  label: 'Корзина',
+} as const satisfies HeaderLink;

@@ -7,3 +7,29 @@ This version has breaking changes — APIs, conventions, and file structure may 
 This block is written and re-added by `next dev` — verify at `node_modules/next/dist/server/lib/generate-agent-files.js`. Removing it from a diff only re-creates the uncommitted change; committing it with your work keeps the tree clean.
 
 <!-- END:nextjs-agent-rules -->
+
+# ASD frontend
+
+Интерфейс на русском. Стек: Next.js App Router, React, TypeScript, Tailwind CSS 4, pnpm.
+
+## FSD
+
+Код живёт в `src` и импортируется только вниз по слоям:
+
+`app` → `widgets` → `features` → `entities` → `shared`
+
+- `app` — маршруты, layout и провайдеры. Страницы собирают виджеты и не содержат переиспользуемую вёрстку.
+- `widgets` — самостоятельные блоки страницы. Пример: `src/widgets/header`.
+- `features` — действия пользователя.
+- `entities` — бизнес-сущности.
+- `shared` — токены, утилиты и UI без доменной логики. Пример: `src/shared/ui/logo`.
+
+Хедер импортируется из `@/widgets/header/Header`. Наружу не импортировать файлы из `ui` и `config` другого слайса. Общие данные описывать один раз: пункты хедера лежат в `src/widgets/header/config/navigation.ts`, ссылки рисует один `HeaderNavLink`. Круглые иконки-ссылки — `@/shared/ui/icon-link`.
+
+Ниже 768px вместо текстового меню — кнопки кабинета, корзины и бургер. Бургер открывает ту же навигацию. Меню закрывается повторным нажатием на бургер, кликом по пункту и кликом вне меню. С 768px показывается прежний хедер: логотип, пункты и кнопка кабинета. От 768px до 1024px отступы компактнее, с 1024px — просторные.
+
+## Стили
+
+Цвета, тени и скругления брать из переменных `:root` в `src/app/globals.css` и токенов `tailwind.theme.mjs`. В классах это `bg-appPrimary`, `text-textPrimary`, `shadow-shadowHard`, `rounded-full`. Не хардкодить hex, если для цвета уже есть токен. Ширина страницы — `--page-width` (1280px), класс `max-w-page` на общей обёртке в корневом layout.
+
+Порядок импортов задаёт `.prettierrc.cjs`: `next`/`react`, сторонние пакеты, `@/shared`, `@/entities`, `@/features`, `@/widgets`, относительные импорты.

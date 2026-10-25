@@ -1,4 +1,8 @@
+import tsPlugin from '@typescript-eslint/eslint-plugin';
+import tsParser from '@typescript-eslint/parser';
 import nextVitals from 'eslint-config-next/core-web-vitals';
+import prettierConfig from 'eslint-config-prettier';
+import prettierPlugin from 'eslint-plugin-prettier';
 import tailwindcss from 'eslint-plugin-tailwindcss';
 import { defineConfig, globalIgnores } from 'eslint/config';
 import globals from 'globals';
@@ -18,25 +22,36 @@ export default defineConfig([
     languageOptions: {
       globals: { ...globals.node },
     },
+    plugins: {
+      prettier: prettierPlugin,
+    },
+    rules: {
+      'prettier/prettier': 'error',
+    },
   },
   {
     files: ['**/*.{ts,tsx}'],
     languageOptions: {
+      parser: tsParser,
       globals: { ...globals.browser, ...globals.node },
       parserOptions: {
         project: ['./tsconfig.eslint.json'],
         tsconfigRootDir: __dirname,
       },
     },
-    plugins: { tailwindcss },
+    plugins: {
+      '@typescript-eslint': tsPlugin,
+      tailwindcss,
+      prettier: prettierPlugin,
+    },
     rules: {
-      'no-unused-vars': [
+      'no-unused-vars': 'off',
+      '@typescript-eslint/no-unused-vars': [
         'warn',
         { argsIgnorePattern: '^_', varsIgnorePattern: '^[A-Z_]+$' },
       ],
+      'prettier/prettier': 'error',
 
-      semi: ['error', 'always'],
-      quotes: ['error', 'single'],
       'react/prop-types': 'off',
       'react/react-in-jsx-scope': 'off',
       'react/jsx-no-undef': 'error',
@@ -47,4 +62,6 @@ export default defineConfig([
       'react/self-closing-comp': ['error', { component: true, html: true }],
     },
   },
+
+  prettierConfig,
 ]);
