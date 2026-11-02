@@ -18,7 +18,7 @@ export function HeaderNavLink({
       href={href}
       aria-current={isActive ? 'page' : undefined}
       className={cn(
-        'text-textHeader hover:text-appTertiary rounded-full py-2 text-sm leading-5 font-semibold whitespace-nowrap transition-colors lg:text-base lg:leading-6 lg:font-bold',
+        'text-textHeader hover:text-appTertiary rounded-full py-2 text-sm leading-5 font-semibold whitespace-nowrap transition-colors lg:text-base lg:leading-6 lg:font-medium',
         isActive && 'text-textSecondary',
       )}
     >

@@ -22,7 +22,7 @@ export function HeaderMenuButton({
       aria-label={isOpen ? 'Закрыть меню' : 'Открыть меню'}
       className={cn(
         iconLinkClassName,
-        'bg-textSecondary text-appPrimary hover:bg-appTertiary',
+        'bg-appSecondary text-appPrimary hover:bg-appTertiary',
       )}
       onClick={onClick}
     >

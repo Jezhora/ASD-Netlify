@@ -12,12 +12,22 @@ html {
   --app-borderColor: #c4e3d7;
   --app-borderSecondary: #1a4a3f;
   --app-borderTertiary: #e0e0e0;
+  --app-borderFooter: #18483e;
+  --app-borderMobile: #ffffff1a;
+  --app-footerBg: #181f23;
+  --app-buttonLight: #e9efeb;
 
   --app-primaryText: #0c2822;
-  --app-secondaryText: #005142;
-  --app-lightText: #0c2822;
-  --app-tertiaryText: #82f7d8;
+  --app-lightText: #82f7d8;
   --app-headerText: #2d4940;
+  --app-footerText: #8faea3;
+  --app-footerTextSecondary: #72978c;
+  --app-footerTabletText: #50565e;
+  --app-footerMobileText: #dee4e0;
+
+  --app-statusText: #34d399;
+
+  --app-footerIcon: #16a085;
 
   --shadow-light: 0px 1px 2px 0px #0000000d;
   --shadow-soft: 0px 2px 4px -2px #0000001a;

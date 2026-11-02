@@ -11,7 +11,7 @@ export function Logo({ className }: LogoProps) {
   return (
     <Link
       href="/"
-      className={cn('inline-flex shrink-0 items-center rounded-full', className)}
+      className={cn('inline-flex shrink-0 items-center', className)}
     >
       <Image
         src="/logo.png"

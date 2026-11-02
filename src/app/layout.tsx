@@ -3,7 +3,9 @@ import { Toaster } from 'sonner';
 
 import { cn } from '@/shared/lib/shadcn/utils';
 
+import { Footer } from '@/widgets/footer/Footer';
 import { Header } from '@/widgets/header/Header';
+import { QuickActions } from '@/widgets/quick-actions/QuickActions';
 
 import './globals.css';
 import { ReactQueryProvider } from './providers/react-query';
@@ -35,6 +37,8 @@ export default function RootLayout({
           <div className="max-w-page mx-auto flex min-h-dvh w-full flex-col">
             <Header />
             {children}
+            <Footer />
+            <QuickActions />
           </div>
           <Toaster />
         </ReactQueryProvider>

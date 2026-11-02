@@ -28,6 +28,10 @@ This block is written and re-added by `next dev` — verify at `node_modules/nex
 
 Ниже 768px вместо текстового меню — кнопки кабинета, корзины и бургер. Бургер открывает ту же навигацию. Меню закрывается повторным нажатием на бургер, кликом по пункту и кликом вне меню. С 768px показывается прежний хедер: логотип, пункты и кнопка кабинета. От 768px до 1024px отступы компактнее, с 1024px — просторные.
 
+Футер импортируется из `@/widgets/footer/Footer`. Тексты и ссылки задаются один раз в `src/widgets/footer/config/content.ts`, адреса страниц — в `PAGES`. Колонку рисует `FooterSection`, список ссылок — `FooterLinks` через один `FooterLink`, строку контакта с иконкой — `FooterContactRow`. Ниже 768px показывается `FooterMobile`: логотип `@/shared/ui/logo`, описание, карточка контактов и два ряда ссылок. Фон `bg-appFooterBg`, текст `text-textFooter`, телефон `text-appPrimary`, иконки `text-appFooterIcon`, рамка карточки и разделитель `border-appBorderFooter`. С 768px до 1024px — `FooterTablet`: четыре колонки (бренд, каталог, информация, связь), контакты парами через `FooterContactPair`. С 1024px — прежний футер с `FooterContacts`. Копирайт компактных версий общий. Подписи `text-appFooterTextSecondary`, ссылка OEM и статус склада `text-textLight`.
+
+Ниже 768px в layout после футера стоит `@/widgets/quick-actions/QuickActions` и идёт следом за ним в потоке страницы. Действия задаются один раз в `config/actions.ts`, кнопку рисует `QuickActionLink` через `@/shared/ui/button`. «Позвонить» ведёт на `mobileSalesPhone` из `@/shared/config/contacts` (тот же номер, что в мобильном футере), «Подобрать» — в каталог. Светлая кнопка `bg-appBorderTertiary text-appSecondary`, тёмная — базовые стили `Button`. С 768px панель скрыта, нижний отступ страницы тоже.
+
 ## Стили
 
 Цвета, тени и скругления брать из переменных `:root` в `src/app/globals.css` и токенов `tailwind.theme.mjs`. В классах это `bg-appPrimary`, `text-textPrimary`, `shadow-shadowHard`, `rounded-full`. Не хардкодить hex, если для цвета уже есть токен. Ширина страницы — `--page-width` (1280px), класс `max-w-page` на общей обёртке в корневом layout.

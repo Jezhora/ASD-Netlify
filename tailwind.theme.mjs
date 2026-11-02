@@ -5,11 +5,19 @@ export const COLORS = {
   appBorderColor: 'var(--app-borderColor)',
   appBorderSecondary: 'var(--app-borderSecondary)',
   appBorderTertiary: 'var(--app-borderTertiary)',
-  textTertiary: 'var(--app-tertiaryText)',
+  appBorderFooter: 'var(--app-borderFooter)',
+  appFooterBg: 'var(--app-footerBg)',
+  appFooterIcon: 'var(--app-footerIcon)',
+  appFooterTextSecondary: 'var(--app-footerTextSecondary)',
+  appFooterTabletText: 'var(--app-footerTabletText)',
+  appFooterMobileText: 'var(--app-footerMobileText)',
+  appBorderMobile: 'var(--app-borderMobile)',
+  appButtonLight: 'var(--app-buttonLight)',
+  appStatusText: 'var(--app-statusText)',
   textPrimary: 'var(--app-primaryText)',
-  textSecondary: 'var(--app-secondaryText)',
-  textTertiary: 'var(--app-tertiaryText)',
+  textLight: 'var(--app-lightText)',
   textHeader: 'var(--app-headerText)',
+  textFooter: 'var(--app-footerText)',
 };
 
 export const SHADOW = {
@@ -22,6 +30,7 @@ export const SHADOW = {
 
 export const BORDER = {
   radius: {
+    footerMobile: '2px',
     btn: '8px',
     sidebar: '12px',
     input: '8px',
