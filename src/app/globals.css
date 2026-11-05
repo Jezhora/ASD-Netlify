@@ -14,8 +14,11 @@ html {
   --app-borderTertiary: #e0e0e0;
   --app-borderFooter: #18483e;
   --app-borderMobile: #ffffff1a;
+  --app-searchBorder: #ffffff4d;
+  --app-itemBorder: #ffffff33;
   --app-footerBg: #181f23;
   --app-buttonLight: #e9efeb;
+  --app-itemBackground: #00000066;
 
   --app-primaryText: #0c2822;
   --app-lightText: #82f7d8;
@@ -24,14 +27,21 @@ html {
   --app-footerTextSecondary: #72978c;
   --app-footerTabletText: #50565e;
   --app-footerMobileText: #dee4e0;
+  --app-searchPlaceholder: #84a399;
 
   --app-statusText: #34d399;
-
   --app-footerIcon: #16a085;
 
   --shadow-light: 0px 1px 2px 0px #0000000d;
   --shadow-soft: 0px 2px 4px -2px #0000001a;
   --shadow-hard: 0px 4px 6px -1px #0000001a;
+  --app-heroGradient: linear-gradient(0deg, #0c2822, #0c2822);
+  --app-heroGradientSecondary: linear-gradient(
+    180deg,
+    rgba(12, 40, 34, 0.45) 0%,
+    rgba(12, 40, 34, 0.75) 100%
+  );
+
   --backdrop-filter: blur(4px);
   --backdrop-filterHeader: blur(12px);
   --page-width: 1280px;

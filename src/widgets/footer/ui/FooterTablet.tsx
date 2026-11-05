@@ -14,7 +14,7 @@ const tabletSectionClassName = 'gap-3 pb-0';
 
 export function FooterTablet() {
   return (
-    <div className="px-6 py-10">
+    <div className="px-20 py-14">
       <div className="grid grid-cols-4 gap-8">
         <FooterBrand
           description={footerTabletBrand.description}

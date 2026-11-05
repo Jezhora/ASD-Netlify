@@ -1,7 +1,9 @@
+import { Hero } from '@/widgets/hero/Hero';
+
 export default function HomePage() {
   return (
-    <main className="flex flex-1 items-center justify-center">
-      <h1 className="text-2xl font-medium">ASD</h1>
+    <main className="flex flex-1 flex-col">
+      <Hero />
     </main>
   );
 }
