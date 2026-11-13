@@ -34,5 +34,5 @@ export const heroMobileContent = {
     'Прямые поставки от производителей в сжатые сроки для комбайнов и тракторов.',
   searchLabel: 'Поиск по OEM или названию детали',
   searchPlaceholder: '0000755860, RE504836...',
-  imageSrc: heroTabletContent.imageSrc,
+  imageSrc: '/backgrounds/heroBgTablet.png',
 } as const;

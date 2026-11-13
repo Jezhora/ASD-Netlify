@@ -14,11 +14,15 @@ html {
   --app-borderTertiary: #e0e0e0;
   --app-borderFooter: #18483e;
   --app-borderMobile: #ffffff1a;
+  --app-borderTabletSecondary: #e8ecef;
   --app-searchBorder: #ffffff4d;
   --app-itemBorder: #ffffff33;
+  --app-brandBackground: #ffffff26;
+  --app-cardBorder: #16443a;
   --app-footerBg: #181f23;
   --app-buttonLight: #e9efeb;
   --app-itemBackground: #00000066;
+  --app-lightBackground: #eff5f1;
 
   --app-primaryText: #0c2822;
   --app-lightText: #82f7d8;
@@ -27,10 +31,20 @@ html {
   --app-footerTextSecondary: #72978c;
   --app-footerTabletText: #50565e;
   --app-footerMobileText: #dee4e0;
+  --app-productCardText: #ccfbf1;
   --app-searchPlaceholder: #84a399;
+  --app-productCardDescriptionText: #ffffffcc;
+  --app-productCardPriceText: #ffffffb2;
+  --app-statusCardText: #6ee7b7;
+  --app-statusCardTextSecondary: #002019;
 
   --app-statusText: #34d399;
   --app-footerIcon: #16a085;
+  --app-brandJohnDeere: #367c2b;
+  --app-brandClaas: #ff5252;
+  --app-brandClaasMark: #ffed00;
+  --app-JohnDeereBackground: #0000004d;
+  --app-ClaasBackground: #00000066;
 
   --shadow-light: 0px 1px 2px 0px #0000000d;
   --shadow-soft: 0px 2px 4px -2px #0000001a;

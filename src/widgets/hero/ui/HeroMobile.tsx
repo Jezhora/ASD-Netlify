@@ -11,7 +11,7 @@ export function HeroMobile() {
         alt=""
         fill
         loading="eager"
-        sizes="100vw"
+        sizes="(min-width: 768px) 0px, 100vw"
         className="object-cover"
       />
       <div

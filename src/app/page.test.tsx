@@ -9,5 +9,8 @@ describe('HomePage', () => {
     expect(
       screen.getByRole('heading', { name: 'Claas John Deere' }),
     ).toBeInTheDocument();
+    expect(
+      screen.getAllByRole('heading', { name: 'Популярные товары' }),
+    ).toHaveLength(3);
   });
 });

@@ -29,7 +29,7 @@ export function HeaderNav({
       aria-label="Основная навигация"
       inert={inert || undefined}
       className={cn(
-        'flex items-center justify-center gap-3 md:gap-4 lg:gap-8',
+        'flex items-center justify-center gap-3 md:flex-wrap md:gap-2 lg:gap-8',
         className,
       )}
       onClick={(event) => {

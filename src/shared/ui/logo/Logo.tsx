@@ -19,7 +19,7 @@ export function Logo({ className }: LogoProps) {
         width={335}
         height={112}
         loading="eager"
-        className="h-auto w-23.75 md:w-30 lg:w-42"
+        className="h-auto w-23.75 md:w-28 lg:w-42"
       />
     </Link>
   );

@@ -10,7 +10,7 @@ export function HeroTablet() {
         src={heroTabletContent.imageSrc}
         alt=""
         fill
-        sizes="100vw"
+        sizes="(max-width: 767px) 0px, (min-width: 1024px) 0px, 100vw"
         className="object-cover object-right"
       />
       <div
