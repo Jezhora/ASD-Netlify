@@ -18,10 +18,12 @@ export const COLORS = {
   appItemBorder: 'var(--app-itemBorder)',
   appItemBackground: 'var(--app-itemBackground)',
   appLightBackground: 'var(--app-lightBackground)',
+  appProductCardText: 'var(--app-productCardText)',
   appProductCardDescriptionText: 'var(--app-productCardDescriptionText)',
   appProductCardPriceText: 'var(--app-productCardPriceText)',
   appStatusCardText: 'var(--app-statusCardText)',
   appStatusCardTextSecondary: 'var(--app-statusCardTextSecondary)',
+  appDeliveryDescriptionText: 'var(--app-deliveryDescriptionText)',
   appSearchBorder: 'var(--app-searchBorder)',
   appSearchPlaceholder: 'var(--app-searchPlaceholder)',
   appHeroGradient: 'var(--app-heroGradient)',
@@ -37,6 +39,8 @@ export const COLORS = {
   textLight: 'var(--app-lightText)',
   textHeader: 'var(--app-headerText)',
   textFooter: 'var(--app-footerText)',
+  appDeliveryGradient: 'var(--app-deliveryGradient)',
+  appHighlightBackground: 'var(--app-highlightBackground)',
 };
 
 export const SHADOW = {
@@ -56,6 +60,7 @@ export const BORDER = {
     modal: '32px',
     card: '8px',
     icons: '6px',
+    highlight: '16px',
     image: '24px',
     tabletCard: '28px',
     full: '9999px',

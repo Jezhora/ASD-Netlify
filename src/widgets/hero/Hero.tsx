@@ -8,7 +8,7 @@ export function Hero() {
     <>
       <section
         id="hero"
-        className="bg-appHeroGradient bg-appHeroGradientSecondary relative hidden w-full flex-col items-center justify-center gap-6 overflow-hidden lg:flex"
+        className="relative hidden w-full flex-col items-center justify-center gap-6 overflow-hidden lg:flex"
       >
         <Image
           src={heroContent.imageSrc}
@@ -20,7 +20,7 @@ export function Hero() {
         />
         <div
           aria-hidden="true"
-          className="bg-appTertiary absolute inset-0 opacity-40"
+          className="absolute inset-0 bg-[linear-gradient(180deg,rgba(12,40,34,0.45)_0%,rgba(12,40,34,0.75)_100%)]"
         />
         <HeroContent />
         <div className="z-10 flex w-full justify-center pb-12">

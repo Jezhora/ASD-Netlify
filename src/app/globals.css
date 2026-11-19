@@ -23,6 +23,7 @@ html {
   --app-buttonLight: #e9efeb;
   --app-itemBackground: #00000066;
   --app-lightBackground: #eff5f1;
+  --app-highlightBackground: #00000080;
 
   --app-primaryText: #0c2822;
   --app-lightText: #82f7d8;
@@ -37,6 +38,7 @@ html {
   --app-productCardPriceText: #ffffffb2;
   --app-statusCardText: #6ee7b7;
   --app-statusCardTextSecondary: #002019;
+  --app-deliveryDescriptionText: #ffffffe5;
 
   --app-statusText: #34d399;
   --app-footerIcon: #16a085;
@@ -54,6 +56,12 @@ html {
     180deg,
     rgba(12, 40, 34, 0.45) 0%,
     rgba(12, 40, 34, 0.75) 100%
+  );
+  --app-deliveryGradient: linear-gradient(
+    90deg,
+    #181f23 0%,
+    rgba(24, 31, 35, 0.7) 50%,
+    #181f23 100%
   );
 
   --backdrop-filter: blur(4px);
