@@ -39,8 +39,19 @@ export const COLORS = {
   textLight: 'var(--app-lightText)',
   textHeader: 'var(--app-headerText)',
   textFooter: 'var(--app-footerText)',
+  textAdvantages: 'var(--app-advantagesText)',
   appDeliveryGradient: 'var(--app-deliveryGradient)',
   appHighlightBackground: 'var(--app-highlightBackground)',
+  appAdvantagesMarkBackground: 'var(--app-advantagesMarkBackground)',
+  appAdvantagesMarkBackgroundSecondary:
+    'var(--app-advantagesMarkBackgroundSecondary)',
+  appAdvantagesMarkBackgroundTertiary: 'var(--app-advantagesMarkBackgroundTertiary)',
+  appAdvantagesMarkBorder: 'var(--app-advantagesMarkBorder)',
+  appAdvantagesMarkBorderSecondary: 'var(--app-advantagesMarkBorderSecondary)',
+  appAdvantagesCardText: 'var(--app-advantagesCardText)',
+  appAdvantagesCardTextSecondary: 'var(--app-advantagesCardTextSecondary)',
+  appAdvantagesCardTextTertiary: 'var(--app-advantagesCardTextTertiary)',
+  appAdvantagesMarkIcon: 'var(--app-advantagesMarkIcon)',
 };
 
 export const SHADOW = {

@@ -1,5 +1,8 @@
 @import 'tailwindcss';
 @config '../../tailwind.config.ts';
+@source inline(
+  'bg-appAdvantagesMarkBackground bg-appAdvantagesMarkBackgroundSecondary bg-appAdvantagesMarkBackgroundTertiary border-(--app-searchBorder) border-(--app-advantagesMarkBorder) border-(--app-advantagesMarkBorderSecondary) [background-image:var(--app-advantagesCardGradient)] md:[background-image:none] lg:[background-image:var(--app-advantagesCardGradient)] md:bg-appSecondary lg:bg-appTertiary text-(--app-advantagesMarkIcon) text-(--app-advantagesCardTextSecondary) text-(--app-advantagesCardTextTertiary) lg:text-(--app-advantagesCardTextSecondary) lg:text-(--app-advantagesCardTextTertiary)'
+);
 
 html {
   scrollbar-gutter: stable;
@@ -24,6 +27,12 @@ html {
   --app-itemBackground: #00000066;
   --app-lightBackground: #eff5f1;
   --app-highlightBackground: #00000080;
+  --app-advantagesMarkBackground: #ffffff40;
+  --app-advantagesMarkBackgroundSecondary: #16a0854d;
+  --app-advantagesMarkBackgroundTertiary: #d6725f4d;
+  --app-advantagesMarkBorder: #16a08566;
+  --app-advantagesMarkBorderSecondary: #d6725f66;
+  --app-advantagesMarkIcon: #d6725f;
 
   --app-primaryText: #0c2822;
   --app-lightText: #82f7d8;
@@ -39,6 +48,10 @@ html {
   --app-statusCardText: #6ee7b7;
   --app-statusCardTextSecondary: #002019;
   --app-deliveryDescriptionText: #ffffffe5;
+  --app-advantagesText: #46665c;
+  --app-advantagesCardText: #f0fdfa;
+  --app-advantagesCardTextSecondary: #7fa397;
+  --app-advantagesCardTextTertiary: #99f6e4;
 
   --app-statusText: #34d399;
   --app-footerIcon: #16a085;
@@ -59,9 +72,14 @@ html {
   );
   --app-deliveryGradient: linear-gradient(
     90deg,
-    #181f23 0%,
+    var(--app-footerBg) 0%,
     rgba(24, 31, 35, 0.7) 50%,
-    #181f23 100%
+    var(--app-footerBg) 100%
+  );
+  --app-advantagesCardGradient: linear-gradient(
+    135deg,
+    #123830 0%,
+    var(--app-tertiary) 100%
   );
 
   --backdrop-filter: blur(4px);
