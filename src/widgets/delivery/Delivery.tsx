@@ -18,7 +18,7 @@ export function Delivery() {
           aria-hidden="true"
           className="bg-appSecondary absolute inset-0 opacity-20"
         />
-        <div className="absolute inset-0 bg-[linear-gradient(90deg,rgba(0,0,0,0.9)_0%,rgba(0,0,0,0.5)_50%,rgba(0,0,0,0.85)_100%)]" />
+        <div className="absolute inset-0 [background-image:var(--app-deliveryGradientSecondary)]" />
         <DeliveryContent />
       </section>
       <DeliveryTablet />

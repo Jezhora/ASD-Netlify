@@ -15,7 +15,7 @@ export function DeliveryTablet() {
       />
       <div
         aria-hidden="true"
-        className="absolute inset-0 bg-[linear-gradient(90deg,#181f23_0%,rgba(24,31,35,0.7)_50%,#181f23_100%)]"
+        className="absolute inset-0 [background-image:var(--app-deliveryGradient)]"
       />
       <div className="bg-appItemBackground absolute inset-0" />
       <DeliveryTabletContent />

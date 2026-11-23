@@ -20,7 +20,7 @@ export function Hero() {
         />
         <div
           aria-hidden="true"
-          className="absolute inset-0 bg-[linear-gradient(180deg,rgba(12,40,34,0.45)_0%,rgba(12,40,34,0.75)_100%)]"
+          className="absolute inset-0 [background-image:var(--app-heroGradientSecondary)]"
         />
         <HeroContent />
         <div className="z-10 flex w-full justify-center pb-12">

@@ -52,6 +52,9 @@ export const COLORS = {
   appAdvantagesCardTextSecondary: 'var(--app-advantagesCardTextSecondary)',
   appAdvantagesCardTextTertiary: 'var(--app-advantagesCardTextTertiary)',
   appAdvantagesMarkIcon: 'var(--app-advantagesMarkIcon)',
+  appCabinetFeatureText: 'var(--app-cabinetFeatureText)',
+  appCabinetFeatureBackground: 'var(--app-CabinetFeatureBackground)',
+  appCabinetGradientMobile: 'var(--app-cabinetGradientMobile)',
 };
 
 export const SHADOW = {

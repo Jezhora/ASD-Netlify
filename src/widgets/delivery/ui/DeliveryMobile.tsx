@@ -15,7 +15,7 @@ export function DeliveryMobile() {
       />
       <div
         aria-hidden="true"
-        className="absolute inset-0 bg-[linear-gradient(0deg,#181F23_0%,rgba(24,31,35,0.85)_50%,rgba(24,31,35,0.9)_100%)]"
+        className="absolute inset-0 [background-image:var(--app-deliveryGradientTertiary)]"
       />
       <DeliveryMobileContent />
     </section>

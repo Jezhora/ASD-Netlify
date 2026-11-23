@@ -33,6 +33,7 @@ html {
   --app-advantagesMarkBorder: #16a08566;
   --app-advantagesMarkBorderSecondary: #d6725f66;
   --app-advantagesMarkIcon: #d6725f;
+  --app-cabinetFeatureText: #ccfbf1cc;
 
   --app-primaryText: #0c2822;
   --app-lightText: #82f7d8;
@@ -60,6 +61,7 @@ html {
   --app-brandClaasMark: #ffed00;
   --app-JohnDeereBackground: #0000004d;
   --app-ClaasBackground: #00000066;
+  --app-CabinetFeatureBackground: #00000099;
 
   --shadow-light: 0px 1px 2px 0px #0000000d;
   --shadow-soft: 0px 2px 4px -2px #0000001a;
@@ -70,16 +72,58 @@ html {
     rgba(12, 40, 34, 0.45) 0%,
     rgba(12, 40, 34, 0.75) 100%
   );
+  --app-heroGradientTertiary: linear-gradient(
+    90deg,
+    rgba(24, 31, 35, 0.95) 0%,
+    rgba(24, 31, 35, 0.8) 50%,
+    rgba(24, 31, 35, 0.4) 100%
+  );
+  --app-heroGradientQuaternary: linear-gradient(
+    0deg,
+    var(--app-footerBg) 0%,
+    rgba(24, 31, 35, 0) 50%,
+    rgba(0, 0, 0, 0.3) 100%
+  );
+  --app-deliveryGradientSecondary: linear-gradient(
+    90deg,
+    rgba(0, 0, 0, 0.9) 0%,
+    rgba(0, 0, 0, 0.5) 50%,
+    rgba(0, 0, 0, 0.85) 100%
+  );
   --app-deliveryGradient: linear-gradient(
     90deg,
     var(--app-footerBg) 0%,
     rgba(24, 31, 35, 0.7) 50%,
     var(--app-footerBg) 100%
   );
+  --app-deliveryGradientTertiary: linear-gradient(
+    0deg,
+    var(--app-footerBg) 0%,
+    rgba(24, 31, 35, 0.85) 50%,
+    rgba(24, 31, 35, 0.9) 100%
+  );
   --app-advantagesCardGradient: linear-gradient(
     135deg,
     #123830 0%,
     var(--app-tertiary) 100%
+  );
+  --app-cabinetGradient: linear-gradient(
+    90deg,
+    rgba(0, 0, 0, 0.9) 0%,
+    rgba(0, 0, 0, 0.75) 50%,
+    rgba(0, 0, 0, 0.85) 100%
+  );
+  --app-cabinetGradientSecondary: linear-gradient(
+    90deg,
+    rgba(24, 31, 35, 0.95) 0%,
+    rgba(24, 31, 35, 0.85) 50%,
+    rgba(24, 31, 35, 0.7) 100%
+  );
+  --app-cabinetGradientMobile: linear-gradient(
+    0deg,
+    #181f23 0%,
+    rgba(24, 31, 35, 0.9) 50%,
+    rgba(24, 31, 35, 0.9) 100%
   );
 
   --backdrop-filter: blur(4px);
