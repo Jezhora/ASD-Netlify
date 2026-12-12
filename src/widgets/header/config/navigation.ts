@@ -6,7 +6,7 @@ export type HeaderLink = {
 };
 
 export const headerNavigation = [
-  { href: PAGES.CATALOG, label: 'Каталог запчастей' },
+  { href: PAGES.CLAAS, label: 'Каталог запчастей' },
   { href: PAGES.DELIVERY, label: 'Оплата и доставка' },
   { href: PAGES.CONTACTS, label: 'Контакты' },
 ] as const satisfies readonly HeaderLink[];
@@ -20,3 +20,11 @@ export const headerCartLink = {
   href: PAGES.CART,
   label: 'Корзина',
 } as const satisfies HeaderLink;
+
+export function isHeaderLinkActive(pathname: string, href: string) {
+  if (href === PAGES.CLAAS) {
+    return pathname === href || pathname.startsWith(`${PAGES.CATALOG}/`);
+  }
+
+  return pathname === href;
+}

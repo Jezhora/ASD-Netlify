@@ -55,6 +55,28 @@ export const COLORS = {
   appCabinetFeatureText: 'var(--app-cabinetFeatureText)',
   appCabinetFeatureBackground: 'var(--app-CabinetFeatureBackground)',
   appCabinetGradientMobile: 'var(--app-cabinetGradientMobile)',
+  appCatalogHeroGradient: 'var(--app-catalogHeroGradient)',
+  appCatalogHeroBackground: 'var(--app-catalogHeroBackground)',
+  appCatalogText: 'var(--app-catalogText)',
+  appCatalogTextSecondary: 'var(--app-catalogTextSecondary)',
+  appProductCardBorder: 'var(--app-productCardBorder)',
+  appProductCardStock: 'var(--app-productCardStock)',
+  appProductCardStockBackground: 'var(--app-productCardStockBackground)',
+  appProductCardStockSecondary: 'var(--app-productCardStockSecondary)',
+  appProductCardStockBackgroundSecondary:
+    'var(--app-productCardStockBackgroundSecondary)',
+  appProductCardStockText: 'var(--app-productCardStockText)',
+  appProductCardStockTextSecondary: 'var(--app-productCardStockTextSecondary)',
+  appProductCardImageBackground: 'var(--app-productCardImageBackground)',
+  appProductCardImageBackgroundSecondary:
+    'var(--app-productCardImageBackgroundSecondary)',
+  backdropFilterCatalogHero: 'var(--backdrop-filterCatalogHero)',
+  shadowCatalogBrandBar: 'var(--shadow-catalogBrandBar)',
+  shadowCatalogBrandBarSecondary: 'var(--shadow-catalogBrandBarSecondary)',
+  appCatalogBrandBarBackground: 'var(--app-catalogBrandBarBackground)',
+  appProductCardPriceText: 'var(--app-productCardPriceText)',
+  appCatalogBackground: 'var(--app-catalogBackground)',
+  appCatalogAssuranceIcon: 'var(--app-catalogAssuranceIcon)',
 };
 
 export const SHADOW = {

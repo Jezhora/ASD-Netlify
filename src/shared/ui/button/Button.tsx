@@ -5,7 +5,7 @@ import type { ComponentProps } from 'react';
 import { cn } from '@/shared/lib/shadcn/utils';
 
 const buttonClassName =
-  'inline-flex items-center justify-center gap-2 rounded-sidebar lg:rounded-full bg-appSecondary shadow-shadowLight lg:shadow-none text-sm leading-5 font-semibold text-appPrimary transition-colors hover:bg-appTertiary';
+  ' cursor-pointer inline-flex items-center justify-center gap-2 rounded-sidebar lg:rounded-full bg-appSecondary shadow-shadowLight lg:shadow-none text-sm leading-5 font-semibold text-appPrimary transition-colors hover:bg-appTertiary';
 
 type ButtonProps = ComponentProps<'button'> & {
   href?: undefined;

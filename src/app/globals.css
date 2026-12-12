@@ -34,6 +34,9 @@ html {
   --app-advantagesMarkBorderSecondary: #d6725f66;
   --app-advantagesMarkIcon: #d6725f;
   --app-cabinetFeatureText: #ccfbf1cc;
+  --app-catalogHeroBackground: #737373;
+  --app-catalogBrandBarBackground: #ffffff01;
+  --app-catalogBackground: #f5fbf7;
 
   --app-primaryText: #0c2822;
   --app-lightText: #82f7d8;
@@ -53,6 +56,19 @@ html {
   --app-advantagesCardText: #f0fdfa;
   --app-advantagesCardTextSecondary: #7fa397;
   --app-advantagesCardTextTertiary: #99f6e4;
+  --app-catalogText: #171d1b;
+  --app-catalogTextSecondary: #3d4945;
+  --app-productCardBorder: #50565e33;
+  --app-productCardStock: #00846d;
+  --app-productCardStockBackground: #00846d66;
+  --app-productCardStockSecondary: #f59e0b4d;
+  --app-productCardStockBackgroundSecondary: #f59e0b33;
+  --app-productCardStockText: #f59e0b;
+  --app-productCardStockTextSecondary: #f59e0b;
+  --app-productCardImageBackground: #ffffff0d;
+  --app-productCardImageBackgroundSecondary: #00000099;
+  --app-productCardPriceText: #ffffff80;
+  --app-catalogAssuranceIcon: #006856;
 
   --app-statusText: #34d399;
   --app-footerIcon: #16a085;
@@ -63,6 +79,8 @@ html {
   --app-ClaasBackground: #00000066;
   --app-CabinetFeatureBackground: #00000099;
 
+  --shadow-catalogBrandBar: 0px 4px 6px -4px #0000001a;
+  --shadow-catalogBrandBarSecondary: 0px 10px 15px -3px #0000001a;
   --shadow-light: 0px 1px 2px 0px #0000000d;
   --shadow-soft: 0px 2px 4px -2px #0000001a;
   --shadow-hard: 0px 4px 6px -1px #0000001a;
@@ -125,10 +143,18 @@ html {
     rgba(24, 31, 35, 0.9) 50%,
     rgba(24, 31, 35, 0.9) 100%
   );
+  --app-catalogHeroGradient: linear-gradient(
+    0deg,
+    #181f23 0%,
+    rgba(24, 31, 35, 0.75) 50%,
+    rgba(24, 31, 35, 0) 100%
+  );
 
   --backdrop-filter: blur(4px);
   --backdrop-filterHeader: blur(12px);
-  --page-width: 1280px;
+  --backdrop-filterCatalogHero: blur(24px);
+
+  --page-width: 1440px;
 }
 
 @theme inline {

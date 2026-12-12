@@ -4,7 +4,7 @@ import { usePathname } from 'next/navigation';
 
 import { cn } from '@/shared/lib/shadcn/utils';
 
-import { headerNavigation } from '../config/navigation';
+import { headerNavigation, isHeaderLinkActive } from '../config/navigation';
 import { HeaderNavLink } from './index';
 
 type HeaderNavProps = {
@@ -42,7 +42,7 @@ export function HeaderNav({
         <HeaderNavLink
           key={item.href}
           href={item.href}
-          isActive={pathname === item.href}
+          isActive={isHeaderLinkActive(pathname, item.href)}
           label={item.label}
         />
       ))}

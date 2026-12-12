@@ -1,0 +1,28 @@
+import { ArrowRight } from 'lucide-react';
+
+import { Button } from '@/shared/ui/button';
+
+import type { Product } from '@/entities/product';
+
+import { catalogProductHref, catalogProductLabels } from '../config/content';
+
+type CatalogProductActionProps = {
+  product: Product;
+};
+
+export function CatalogProductAction({ product }: CatalogProductActionProps) {
+  const isRequest = product.offer.kind === 'request';
+
+  return (
+    <Button
+      href={catalogProductHref(product.brand, product.oem)}
+      className="bg-appFooterIcon hover:bg-appSecondary rounded-full px-4 py-2.5 text-xs leading-4 font-bold"
+    >
+      {isRequest ? catalogProductLabels.requestPrice : catalogProductLabels.details}
+      <ArrowRight
+        aria-hidden="true"
+        className="size-3.5"
+      />
+    </Button>
+  );
+}
