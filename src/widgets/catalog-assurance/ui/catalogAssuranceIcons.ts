@@ -1,7 +1,7 @@
 import { ShieldCheck, Truck, Warehouse } from 'lucide-react';
 import type { LucideIcon } from 'lucide-react';
 
-import type { CatalogAssuranceId } from '../config/content';
+import type { CatalogAssuranceId } from '../config';
 
 export const catalogAssuranceIcons = {
   quality: ShieldCheck,

@@ -1,4 +1,4 @@
-import type { CatalogAssuranceId } from '../config/content';
+import type { CatalogAssuranceId } from '../config';
 import { catalogAssuranceIcons } from './catalogAssuranceIcons';
 
 type CatalogAssuranceIconProps = {

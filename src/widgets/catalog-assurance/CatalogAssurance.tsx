@@ -1,5 +1,5 @@
-import { catalogAssuranceItems } from './config/content';
-import { CatalogAssuranceList } from './ui';
+import { catalogAssuranceItems } from './config';
+import { CatalogAssuranceList } from './ui/index';
 
 export function CatalogAssurance() {
   return (
