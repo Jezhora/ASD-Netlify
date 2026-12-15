@@ -6,7 +6,7 @@ export const deliveryContent = {
     'Оперативно доставляем оригинальные запчасти и проверенные аналоги Claas и John Deere прямо в ваше хозяйство или до терминала ТК без задержек в посевной и уборочный сезоны.',
   imageSrc: '/backgrounds/deliveryBg.png',
   catalogLabel: 'Перейти в каталог запчастей',
-  catalogHref: PAGES.CATALOG,
+  catalogHref: PAGES.CLAAS,
 } as const;
 
 export const deliveryHighlights = [

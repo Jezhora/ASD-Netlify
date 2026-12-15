@@ -69,6 +69,9 @@ html {
   --app-productCardImageBackgroundSecondary: #00000099;
   --app-productCardPriceText: #ffffff80;
   --app-catalogAssuranceIcon: #006856;
+  --app-productDetailsBackground: #f8f9fa;
+  --app-productDetailsText: #6d7a75;
+  --app-productDetailsTextSecondary: #bccac4;
 
   --app-statusText: #34d399;
   --app-footerIcon: #16a085;

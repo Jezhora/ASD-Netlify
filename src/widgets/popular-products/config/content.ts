@@ -117,10 +117,30 @@ export const popularProducts = [
   },
 ] as const satisfies readonly Product[];
 
-export function popularProductHref(oem: string) {
-  const params = new URLSearchParams({ oem });
+type PopularProduct = (typeof popularProducts)[number];
 
-  return `${PAGES.CATALOG}?${params.toString()}`;
+function popularProductCodes(product: PopularProduct) {
+  const codes: string[] = [...product.oem, product.tabletOem];
+
+  if ('mobileOem' in product) {
+    codes.push(...product.mobileOem);
+  }
+
+  return codes;
+}
+
+export function popularProductPageHref(oem: string) {
+  return `${PAGES.PRODUCT}/${oem}`;
+}
+
+export function getPopularProductOems() {
+  return popularProducts.flatMap((product) => popularProductCodes(product));
+}
+
+export function findPopularProduct(oem: string) {
+  return popularProducts.find((product) =>
+    popularProductCodes(product).includes(oem),
+  );
 }
 
 export const popularProductsTabletContent = {

@@ -19,6 +19,10 @@ describe('CatalogProducts', () => {
       'href',
       '/catalog/claas?oem=0006429100',
     );
+    expect(screen.getAllByRole('link', { name: 'Подробнее' })[0]).toHaveAttribute(
+      'href',
+      '/product/0001472530',
+    );
     expect(screen.getAllByRole('link', { name: 'Подробнее' })).toHaveLength(11);
   });
 

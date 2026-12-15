@@ -77,6 +77,9 @@ export const COLORS = {
   appProductCardPriceText: 'var(--app-productCardPriceText)',
   appCatalogBackground: 'var(--app-catalogBackground)',
   appCatalogAssuranceIcon: 'var(--app-catalogAssuranceIcon)',
+  appProductDetailsBackground: 'var(--app-productDetailsBackground)',
+  appProductDetailsText: 'var(--app-productDetailsText)',
+  appProductDetailsTextSecondary: 'var(--app-productDetailsTextSecondary)',
 };
 
 export const SHADOW = {

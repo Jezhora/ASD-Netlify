@@ -38,9 +38,29 @@ describe('PopularProducts', () => {
     ).toHaveAttribute('src', expect.stringContaining('image6.jpg'));
     expect(screen.getByText('Ремень привода барабана')).toBeInTheDocument();
     expect(screen.getAllByText('В наличии')).toHaveLength(7);
-    expect(screen.getAllByRole('link', { name: 'Подробнее' })[0]).toHaveAttribute(
-      'href',
-      '/catalog?oem=RE504836',
-    );
+    expect(
+      screen
+        .getAllByRole('link', { name: 'Подробнее' })
+        .map((link) => link.getAttribute('href')),
+    ).toEqual([
+      '/product/RE504836',
+      '/product/0001472530',
+      '/product/SE501672',
+      '/product/0006762351',
+      '/product/RE546784',
+      '/product/0006443580',
+      '/product/RE504836',
+      '/product/0000755860',
+      '/product/SE501672',
+      '/product/0006762351',
+      '/product/RE546784',
+      '/product/0007733440',
+      '/product/RE504836',
+      '/product/0001472530',
+      '/product/SE501672',
+      '/product/0006762351',
+      '/product/RE546784',
+      '/product/0006443580',
+    ]);
   });
 });

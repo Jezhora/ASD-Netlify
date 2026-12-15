@@ -1,6 +1,6 @@
 import {
-  popularProductHref,
   popularProductLabels,
+  popularProductPageHref,
   popularProducts,
 } from '../config/content';
 import { ProductCard } from './index';
@@ -13,7 +13,7 @@ export function PopularProductsGrid() {
           <ProductCard
             product={product}
             labels={popularProductLabels}
-            href={popularProductHref(product.oem[0])}
+            href={popularProductPageHref(product.oem[0])}
           />
         </li>
       ))}

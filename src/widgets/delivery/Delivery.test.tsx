@@ -22,6 +22,6 @@ describe('Delivery', () => {
     expect(screen.getByText('От 24 часов')).toBeInTheDocument();
     expect(
       screen.getAllByRole('link', { name: 'Перейти в каталог запчастей' })[0],
-    ).toHaveAttribute('href', '/catalog');
+    ).toHaveAttribute('href', '/catalog/claas');
   });
 });

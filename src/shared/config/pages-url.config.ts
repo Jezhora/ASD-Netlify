@@ -2,6 +2,7 @@ class PAGE {
   HOME = '/';
   AUTH = '/auth';
   CATALOG = '/catalog';
+  PRODUCT = '/product';
   CLAAS = '/catalog/claas';
   JOHN_DEERE = '/catalog/john-deere';
   ENGINES = '/catalog/engines';

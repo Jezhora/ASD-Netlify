@@ -1,5 +1,5 @@
 import {
-  popularProductHref,
+  popularProductPageHref,
   popularProductStockLabel,
   popularProducts,
   popularProductsTabletContent,
@@ -17,7 +17,7 @@ export function PopularProductsTabletGrid() {
             vatLabel={popularProductsTabletContent.vatLabel}
             stockLabel={popularProductStockLabel(product.stockCount)}
             detailsLabel={popularProductsTabletContent.detailsLabel}
-            href={popularProductHref(product.tabletOem)}
+            href={popularProductPageHref(product.tabletOem)}
           />
         </li>
       ))}

@@ -26,6 +26,7 @@ const claasProducts = [
     origin: 'Германия',
     imageSrc: '/catalog/image_1.jpg',
     availability: 'stock',
+    stockCount: 4,
     offer: { kind: 'price', caption: 'vat', amount: '142 000 ₽' },
   },
   {
@@ -36,6 +37,7 @@ const claasProducts = [
     origin: 'Германия',
     imageSrc: '/catalog/image_2.jpg',
     availability: 'stock',
+    stockCount: 24,
     offer: { kind: 'price', caption: 'vat', amount: '18 500 ₽' },
   },
   {
@@ -46,6 +48,7 @@ const claasProducts = [
     origin: 'Optibelt',
     imageSrc: '/catalog/image_3.jpg',
     availability: 'stock',
+    stockCount: 22,
     offer: { kind: 'price', caption: 'vat', amount: '32 400 ₽' },
   },
   {
@@ -56,6 +59,7 @@ const claasProducts = [
     origin: 'Германия',
     imageSrc: '/catalog/image_4.jpg',
     availability: 'stock',
+    stockCount: 8,
     offer: { kind: 'price', caption: 'vat', amount: '47 900 ₽' },
   },
   {
@@ -66,6 +70,7 @@ const claasProducts = [
     origin: 'Schumacher',
     imageSrc: '/catalog/image_5.jpg',
     availability: 'order',
+    stockCount: 0,
     offer: { kind: 'request' },
   },
   {
@@ -76,6 +81,7 @@ const claasProducts = [
     origin: 'Германия',
     imageSrc: '/catalog/image_6.jpg',
     availability: 'stock',
+    stockCount: 16,
     offer: { kind: 'price', caption: 'vat', amount: '9 800 ₽' },
   },
   {
@@ -86,6 +92,7 @@ const claasProducts = [
     origin: 'OEM Claas',
     imageSrc: '/catalog/image_7.jpg',
     availability: 'stock',
+    stockCount: 36,
     offer: { kind: 'price', caption: 'vat', amount: '7 400 ₽' },
   },
   {
@@ -96,6 +103,7 @@ const claasProducts = [
     origin: 'Hardox',
     imageSrc: '/catalog/image_8.jpg',
     availability: 'stock',
+    stockCount: 120,
     offer: { kind: 'price', caption: 'unit', amount: '420 ₽' },
   },
   {
@@ -106,6 +114,7 @@ const claasProducts = [
     origin: 'SKF / Claas',
     imageSrc: '/catalog/image_9.jpg',
     availability: 'stock',
+    stockCount: 14,
     offer: { kind: 'price', caption: 'vat', amount: '12 300 ₽' },
   },
   {
@@ -116,6 +125,7 @@ const claasProducts = [
     origin: 'Германия',
     imageSrc: '/catalog/image_10.jpg',
     availability: 'stock',
+    stockCount: 9,
     offer: { kind: 'price', caption: 'vat', amount: '54 000 ₽' },
   },
   {
@@ -126,6 +136,7 @@ const claasProducts = [
     origin: 'Германия',
     imageSrc: '/catalog/image_11.jpg',
     availability: 'stock',
+    stockCount: 11,
     offer: { kind: 'price', caption: 'vat', amount: '28 700 ₽' },
   },
   {
@@ -136,6 +147,7 @@ const claasProducts = [
     origin: 'Германия',
     imageSrc: '/catalog/image_12.jpg',
     availability: 'stock',
+    stockCount: 6,
     offer: { kind: 'price', caption: 'vat', amount: '16 200 ₽' },
   },
 ] as const satisfies readonly Product[];
@@ -149,6 +161,7 @@ const johnDeereProducts = [
     origin: 'США',
     imageSrc: '/popularProduct/image1.jpg',
     availability: 'stock',
+    stockCount: 32,
     offer: { kind: 'price', caption: 'vat', amount: '4 850 ₽' },
   },
   {
@@ -159,6 +172,7 @@ const johnDeereProducts = [
     origin: 'США',
     imageSrc: '/popularProduct/image3.jpg',
     availability: 'stock',
+    stockCount: 7,
     offer: { kind: 'price', caption: 'vat', amount: '142 900 ₽' },
   },
   {
@@ -169,6 +183,7 @@ const johnDeereProducts = [
     origin: 'Япония / США',
     imageSrc: '/popularProduct/image5.jpg',
     availability: 'stock',
+    stockCount: 18,
     offer: { kind: 'price', caption: 'vat', amount: '38 500 ₽' },
   },
 ] as const satisfies readonly Product[];
@@ -184,4 +199,12 @@ export function getCatalogProducts(brand: string) {
   }
 
   return [];
+}
+
+export function getAllCatalogProducts() {
+  return [...catalogProductsByBrand.claas, ...catalogProductsByBrand['john-deere']];
+}
+
+export function findCatalogProduct(oem: string) {
+  return getAllCatalogProducts().find((product) => product.oem === oem);
 }

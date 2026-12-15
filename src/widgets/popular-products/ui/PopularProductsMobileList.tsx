@@ -1,7 +1,7 @@
 import {
-  popularProductHref,
   popularProductMobileOem,
   popularProductMobileStockLabel,
+  popularProductPageHref,
   popularProducts,
   popularProductsMobileContent,
 } from '../config/content';
@@ -21,7 +21,7 @@ export function PopularProductsMobileList() {
               stockLabel={popularProductMobileStockLabel(product.mobileStock)}
               priceLabel={popularProductsMobileContent.priceLabel}
               detailsLabel={popularProductsMobileContent.detailsLabel}
-              href={popularProductHref(oem[0])}
+              href={popularProductPageHref(oem[0])}
             />
           </li>
         );

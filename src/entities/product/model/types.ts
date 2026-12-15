@@ -13,5 +13,6 @@ export type Product = {
   origin: string;
   imageSrc: string;
   availability: ProductAvailability;
+  stockCount?: number;
   offer: ProductOffer;
 };
