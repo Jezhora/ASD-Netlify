@@ -1,7 +1,8 @@
 @import 'tailwindcss';
 @config '../../tailwind.config.ts';
-
-@custom-variant dark (&:is(.dark *));
+@source inline(
+  'bg-appAdvantagesMarkBackground bg-appAdvantagesMarkBackgroundSecondary bg-appAdvantagesMarkBackgroundTertiary border-(--app-searchBorder) border-(--app-advantagesMarkBorder) border-(--app-advantagesMarkBorderSecondary) [background-image:var(--app-advantagesCardGradient)] md:[background-image:none] lg:[background-image:var(--app-advantagesCardGradient)] md:bg-appSecondary lg:bg-appTertiary text-(--app-advantagesMarkIcon) text-(--app-advantagesCardTextSecondary) text-(--app-advantagesCardTextTertiary) lg:text-(--app-advantagesCardTextSecondary) lg:text-(--app-advantagesCardTextTertiary)'
+);
 
 html {
   scrollbar-gutter: stable;
@@ -9,93 +10,156 @@ html {
 
 :root {
   --app-primary: #ffffff;
-  --app-secondary: #f5f5ff;
-  --app-primaryBlue: #7b79a6;
-  --app-primaryBlueLight: #bbbbe3;
-  --app-blueLight: #a7a5cd;
-  --app-accent: #ee883d;
-  --app-accentLight: #ee873d0f;
+  --app-secondary: #005142;
+  --app-tertiary: #0c2822;
+  --app-borderColor: #c4e3d7;
+  --app-borderSecondary: #1a4a3f;
+  --app-borderTertiary: #e0e0e0;
+  --app-borderFooter: #18483e;
+  --app-borderMobile: #ffffff1a;
+  --app-borderTabletSecondary: #e8ecef;
+  --app-searchBorder: #ffffff4d;
+  --app-itemBorder: #ffffff33;
+  --app-brandBackground: #ffffff26;
+  --app-cardBorder: #16443a;
+  --app-footerBg: #181f23;
+  --app-buttonLight: #e9efeb;
+  --app-itemBackground: #00000066;
+  --app-lightBackground: #eff5f1;
+  --app-highlightBackground: #00000080;
+  --app-advantagesMarkBackground: #ffffff40;
+  --app-advantagesMarkBackgroundSecondary: #16a0854d;
+  --app-advantagesMarkBackgroundTertiary: #d6725f4d;
+  --app-advantagesMarkBorder: #16a08566;
+  --app-advantagesMarkBorderSecondary: #d6725f66;
+  --app-advantagesMarkIcon: #d6725f;
+  --app-cabinetFeatureText: #ccfbf1cc;
+  --app-catalogHeroBackground: #737373;
+  --app-catalogBrandBarBackground: #ffffff01;
+  --app-catalogBackground: #f7fbf9;
 
-  --app-primaryText: #26252d;
-  --app-secondaryText: #64748b;
-  --app-lightText: #ffffff;
-  --app-priceText: #ee883d;
+  --app-primaryText: #0c2822;
+  --app-lightText: #82f7d8;
+  --app-headerText: #2d4940;
+  --app-footerText: #8faea3;
+  --app-footerTextSecondary: #72978c;
+  --app-footerTabletText: #50565e;
+  --app-footerMobileText: #dee4e0;
+  --app-productCardText: #ccfbf1;
+  --app-searchPlaceholder: #84a399;
+  --app-productCardDescriptionText: #ffffffcc;
+  --app-productCardPriceText: #ffffffb2;
+  --app-statusCardText: #6ee7b7;
+  --app-statusCardTextSecondary: #002019;
+  --app-deliveryDescriptionText: #ffffffe5;
+  --app-advantagesText: #46665c;
+  --app-advantagesCardText: #f0fdfa;
+  --app-advantagesCardTextSecondary: #7fa397;
+  --app-advantagesCardTextTertiary: #99f6e4;
+  --app-catalogText: #171d1b;
+  --app-catalogTextSecondary: #3d4945;
+  --app-productCardBorder: #50565e33;
+  --app-productCardStock: #00846d;
+  --app-productCardStockBackground: #00846d66;
+  --app-productCardStockSecondary: #f59e0b4d;
+  --app-productCardStockBackgroundSecondary: #f59e0b33;
+  --app-productCardStockText: #f59e0b;
+  --app-productCardStockTextSecondary: #f59e0b;
+  --app-productCardImageBackground: #e8ecef;
+  --app-productCardImageBackgroundSecondary: #00000099;
+  --app-productCardPriceText: #ffffff80;
+  --app-catalogAssuranceIcon: #006856;
+  --app-productDetailsBackground: #f8f9fa;
+  --app-productDetailsText: #6d7a75;
+  --app-productDetailsTextSecondary: #bccac4;
 
-  --shadow-hard: 0px 9.1px 12.14px -3.03px rgba(37, 37, 37, 0.216);
-  --shadow-soft: 1px 4px 8px 0 rgba(37, 37, 37, 0.08);
+  --app-statusText: #34d399;
+  --app-footerIcon: #16a085;
+  --app-brandJohnDeere: #367c2b;
+  --app-brandClaas: #ff5252;
+  --app-brandClaasMark: #ffed00;
+  --app-JohnDeereBackground: #0000004d;
+  --app-ClaasBackground: #00000066;
+  --app-CabinetFeatureBackground: #00000099;
 
-  --background: oklch(1 0 0);
-  --foreground: oklch(0.145 0 0);
-  --card: oklch(1 0 0);
-  --card-foreground: oklch(0.145 0 0);
-  --popover: oklch(1 0 0);
-  --popover-foreground: oklch(0.145 0 0);
-  --primary: oklch(0.205 0 0);
-  --primary-foreground: oklch(0.985 0 0);
-  --secondary: oklch(0.97 0 0);
-  --secondary-foreground: oklch(0.205 0 0);
-  --muted: oklch(0.97 0 0);
-  --muted-foreground: oklch(0.556 0 0);
-  --accent: oklch(0.97 0 0);
-  --accent-foreground: oklch(0.205 0 0);
-  --destructive: oklch(0.577 0.245 27.325);
-  --destructive-foreground: oklch(0.577 0.245 27.325);
-  --border: oklch(0.922 0 0);
-  --input: oklch(0.922 0 0);
-  --ring: oklch(0.708 0 0);
-  --radius: 0.625rem;
-}
+  --shadow-catalogBrandBar: 0px 4px 6px -4px #0000001a;
+  --shadow-catalogBrandBarSecondary: 0px 10px 15px -3px #0000001a;
+  --shadow-light: 0px 1px 2px 0px #0000000d;
+  --shadow-soft: 0px 2px 4px -2px #0000001a;
+  --shadow-hard: 0px 4px 6px -1px #0000001a;
+  --app-heroGradient: linear-gradient(0deg, #0c2822, #0c2822);
+  --app-heroGradientSecondary: linear-gradient(
+    180deg,
+    rgba(12, 40, 34, 0.45) 0%,
+    rgba(12, 40, 34, 0.75) 100%
+  );
+  --app-heroGradientTertiary: linear-gradient(
+    90deg,
+    rgba(24, 31, 35, 0.95) 0%,
+    rgba(24, 31, 35, 0.8) 50%,
+    rgba(24, 31, 35, 0.4) 100%
+  );
+  --app-heroGradientQuaternary: linear-gradient(
+    0deg,
+    var(--app-footerBg) 0%,
+    rgba(24, 31, 35, 0) 50%,
+    rgba(0, 0, 0, 0.3) 100%
+  );
+  --app-deliveryGradientSecondary: linear-gradient(
+    90deg,
+    rgba(0, 0, 0, 0.9) 0%,
+    rgba(0, 0, 0, 0.5) 50%,
+    rgba(0, 0, 0, 0.85) 100%
+  );
+  --app-deliveryGradient: linear-gradient(
+    90deg,
+    var(--app-footerBg) 0%,
+    rgba(24, 31, 35, 0.7) 50%,
+    var(--app-footerBg) 100%
+  );
+  --app-deliveryGradientTertiary: linear-gradient(
+    0deg,
+    var(--app-footerBg) 0%,
+    rgba(24, 31, 35, 0.85) 50%,
+    rgba(24, 31, 35, 0.9) 100%
+  );
+  --app-advantagesCardGradient: linear-gradient(
+    135deg,
+    #123830 0%,
+    var(--app-tertiary) 100%
+  );
+  --app-cabinetGradient: linear-gradient(
+    90deg,
+    rgba(0, 0, 0, 0.9) 0%,
+    rgba(0, 0, 0, 0.75) 50%,
+    rgba(0, 0, 0, 0.85) 100%
+  );
+  --app-cabinetGradientSecondary: linear-gradient(
+    90deg,
+    rgba(24, 31, 35, 0.95) 0%,
+    rgba(24, 31, 35, 0.85) 50%,
+    rgba(24, 31, 35, 0.7) 100%
+  );
+  --app-cabinetGradientMobile: linear-gradient(
+    0deg,
+    #181f23 0%,
+    rgba(24, 31, 35, 0.9) 50%,
+    rgba(24, 31, 35, 0.9) 100%
+  );
+  --app-catalogHeroGradient: linear-gradient(
+    0deg,
+    #181f23 0%,
+    rgba(24, 31, 35, 0.75) 50%,
+    rgba(24, 31, 35, 0) 100%
+  );
 
-.dark {
-  --app-primary: #32313c;
-  --app-secondary: #26252d;
-  --app-primaryText: #e5e5e5;
-  --app-secondaryText: #a1a1aa;
-  --app-lightText: #e5e5e5;
+  --backdrop-filter: blur(4px);
+  --backdrop-filterHeader: blur(12px);
+  --backdrop-filterCatalogHero: blur(24px);
 
-  --background: oklch(0.145 0 0);
-  --foreground: oklch(0.985 0 0);
-  --card: oklch(0.145 0 0);
-  --card-foreground: oklch(0.985 0 0);
-  --popover: oklch(0.145 0 0);
-  --popover-foreground: oklch(0.985 0 0);
-  --primary: oklch(0.985 0 0);
-  --primary-foreground: oklch(0.205 0 0);
-  --secondary: oklch(0.269 0 0);
-  --secondary-foreground: oklch(0.985 0 0);
-  --muted: oklch(0.269 0 0);
-  --muted-foreground: oklch(0.708 0 0);
-  --accent: oklch(0.269 0 0);
-  --accent-foreground: oklch(0.985 0 0);
-  --destructive: oklch(0.396 0.141 25.723);
-  --destructive-foreground: oklch(0.637 0.237 25.331);
-  --border: oklch(0.269 0 0);
-  --input: oklch(0.269 0 0);
-  --ring: oklch(0.439 0 0);
+  --page-width: 1440px;
 }
 
 @theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --color-card: var(--card);
-  --color-card-foreground: var(--card-foreground);
-  --color-popover: var(--popover);
-  --color-popover-foreground: var(--popover-foreground);
-  --color-primary: var(--primary);
-  --color-primary-foreground: var(--primary-foreground);
-  --color-secondary: var(--secondary);
-  --color-secondary-foreground: var(--secondary-foreground);
-  --color-muted: var(--muted);
-  --color-muted-foreground: var(--muted-foreground);
-  --color-accent: var(--accent);
-  --color-accent-foreground: var(--accent-foreground);
-  --color-destructive: var(--destructive);
-  --color-destructive-foreground: var(--destructive-foreground);
-  --color-border: var(--border);
-  --color-input: var(--input);
-  --color-ring: var(--ring);
-  --radius-sm: calc(var(--radius) - 4px);
-  --radius-md: calc(var(--radius) - 2px);
-  --radius-lg: var(--radius);
-  --radius-xl: calc(var(--radius) + 4px);
+  --max-width-page: var(--page-width);
 }

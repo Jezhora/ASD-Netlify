@@ -1,0 +1,1 @@
+export { CatalogAssuranceList } from './CatalogAssuranceList';

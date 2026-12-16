@@ -1,0 +1,1 @@
+export { QuickActionLink } from './QuickActionLink';
