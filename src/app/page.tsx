@@ -4,6 +4,7 @@ import { Delivery } from '@/widgets/delivery/Delivery';
 import { Hero } from '@/widgets/hero/Hero';
 import { MachinerySeries } from '@/widgets/machinery-series/MachinerySeries';
 import { PopularProducts } from '@/widgets/popular-products/PopularProducts';
+import { SpecialistHelp } from '@/widgets/specialist-help/SpecialistHelp';
 
 export default function HomePage() {
   return (
@@ -13,6 +14,7 @@ export default function HomePage() {
       <Delivery />
       <Advantages />
       <Cabinet />
+      <SpecialistHelp />
       <MachinerySeries />
     </main>
   );

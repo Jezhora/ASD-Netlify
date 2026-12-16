@@ -12,5 +12,10 @@ describe('HomePage', () => {
     expect(
       screen.getAllByRole('heading', { name: 'Популярные товары' }),
     ).toHaveLength(3);
+    expect(
+      screen.getByRole('heading', {
+        name: 'Позвоните или напишите специалистам',
+      }),
+    ).toBeInTheDocument();
   });
 });
