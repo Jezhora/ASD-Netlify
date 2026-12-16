@@ -21,7 +21,7 @@ export function CatalogProductAction({ product }: CatalogProductActionProps) {
           ? catalogProductHref(product.brand, product.oem)
           : `${PAGES.PRODUCT}/${product.oem}`
       }
-      className="bg-appFooterIcon hover:bg-appSecondary rounded-full px-4 py-2.5 text-xs leading-4 font-bold"
+      className="bg-appFooterIcon hover:bg-appSecondary shrink-0 rounded-full px-3.5 py-2 text-xs leading-4 font-bold"
     >
       {isRequest ? catalogProductLabels.requestPrice : catalogProductLabels.details}
       <ArrowRight

@@ -8,9 +8,12 @@ type CatalogProductGridProps = {
 
 export function CatalogProductGrid({ products }: CatalogProductGridProps) {
   return (
-    <ul className="grid grid-cols-1 gap-3.5 md:grid-cols-2 md:gap-5 lg:grid-cols-4 lg:gap-6">
+    <ul className="grid grid-cols-1 gap-4 md:grid-cols-2 md:gap-5 lg:grid-cols-3 lg:gap-5 xl:grid-cols-4 xl:gap-6">
       {products.map((product) => (
-        <li key={product.id}>
+        <li
+          key={product.id}
+          className="h-full"
+        >
           <CatalogProductCard product={product} />
         </li>
       ))}

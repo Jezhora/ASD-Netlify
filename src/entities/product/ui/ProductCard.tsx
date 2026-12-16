@@ -1,11 +1,18 @@
 import type { ReactNode } from 'react';
 
-import type { Product } from '../model/types';
+import { cn } from '@/shared/lib/shadcn/utils';
+
+import type { Product, ProductBrand } from '../model/types';
 import { ProductImage } from './ProductImage';
 import { ProductInfo } from './ProductInfo';
 import { ProductLogo } from './ProductLogo';
 import { ProductPrice } from './ProductPrice';
 import { ProductStock } from './ProductStock';
+
+const productCardBackground = {
+  'john-deere': 'bg-appSecondary',
+  claas: 'bg-appTertiary',
+} as const satisfies Record<ProductBrand, string>;
 
 type ProductCardProps = {
   product: Product;
@@ -14,23 +21,26 @@ type ProductCardProps = {
 
 export function ProductCard({ product, action }: ProductCardProps) {
   return (
-    <article className="border-appProductCardBorder bg-appTertiary rounded-tabletCard flex h-full flex-col border p-5 [box-shadow:var(--shadow-soft),var(--shadow-hard)]">
-      <div className="flex flex-col gap-1 pb-2">
-        <div className="flex flex-wrap items-start justify-between gap-2">
-          <ProductStock availability={product.availability} />
-          <ProductLogo brand={product.brand} />
-        </div>
-        <ProductImage
-          src={product.imageSrc}
-          alt={product.title}
-          origin={product.origin}
-        />
-        <ProductInfo
-          oem={product.oem}
-          title={product.title}
-        />
+    <article
+      className={cn(
+        'rounded-highlight shadow-shadowSoft flex h-full flex-col p-3.5 md:p-4',
+        productCardBackground[product.brand],
+      )}
+    >
+      <div className="flex items-center justify-between gap-3">
+        <ProductLogo brand={product.brand} />
+        <ProductStock availability={product.availability} />
       </div>
-      <div className="border-appBorderMobile mt-auto flex flex-wrap items-end justify-between gap-3 border-t pt-4">
+      <ProductImage
+        src={product.imageSrc}
+        alt={product.title}
+      />
+      <ProductInfo
+        origin={product.origin}
+        oem={product.oem}
+        title={product.title}
+      />
+      <div className="mt-auto flex items-end justify-between gap-3 pt-4">
         <ProductPrice offer={product.offer} />
         {action}
       </div>

@@ -16,7 +16,7 @@ export function ProductLogo({ brand }: ProductLogoProps) {
       alt=""
       width={logo.width}
       height={logo.height}
-      className="h-4 w-auto shrink-0"
+      className="h-4 w-auto shrink-0 md:h-[18px]"
     />
   );
 }

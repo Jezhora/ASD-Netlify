@@ -3,16 +3,14 @@ import { cn } from '@/shared/lib/shadcn/utils';
 import { productCardLabels } from '../config/content';
 import type { ProductAvailability } from '../model/types';
 
-const stockClassName = {
-  stock:
-    'bg-appProductCardStockBackground border-appProductCardStock text-textLight',
-  order:
-    'bg-appProductCardStockBackgroundSecondary border-appProductCardStockSecondary text-appProductCardStockText',
+const stockTextClassName = {
+  stock: 'text-appPrimary',
+  order: 'text-appProductCardStockText',
 } as const satisfies Record<ProductAvailability, string>;
 
 const stockDotClassName = {
-  stock: 'bg-textLight',
-  order: 'bg-appProductCardStockTextSecondary',
+  stock: 'bg-appStatusText',
+  order: 'bg-appBrandClaasMark',
 } as const satisfies Record<ProductAvailability, string>;
 
 type ProductStockProps = {
@@ -23,8 +21,8 @@ export function ProductStock({ availability }: ProductStockProps) {
   return (
     <span
       className={cn(
-        'inline-flex min-w-26.25 items-center gap-1.5 rounded-full border px-2.5 py-1 text-[11px] leading-[16.5px] font-semibold',
-        stockClassName[availability],
+        'inline-flex shrink-0 items-center justify-end gap-1.5 text-right text-xs leading-4 font-medium whitespace-nowrap',
+        stockTextClassName[availability],
       )}
     >
       <span

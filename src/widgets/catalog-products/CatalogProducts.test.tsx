@@ -39,7 +39,7 @@ describe('CatalogProducts', () => {
         name: 'Сегмент косы жатки с насечкой Hardox',
       }),
     ).toBeInTheDocument();
-    expect(screen.getByText('ЦЕНА ЗА ШТ.')).toBeInTheDocument();
+    expect(screen.getByText('Цена за шт.')).toBeInTheDocument();
     expect(screen.getAllByRole('article')).toHaveLength(1);
   });
 

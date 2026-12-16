@@ -4,8 +4,8 @@ export const productCardLabels = {
   oem: 'OEM:',
   stock: 'В наличии',
   order: 'Под заказ от 20 дней',
-  vat: 'ЦЕНА С НДС',
-  unit: 'ЦЕНА ЗА ШТ.',
+  vat: 'Цена с НДС',
+  unit: 'Цена за шт.',
   request: 'По запросу',
 } as const;
 

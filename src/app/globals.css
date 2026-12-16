@@ -36,7 +36,7 @@ html {
   --app-cabinetFeatureText: #ccfbf1cc;
   --app-catalogHeroBackground: #737373;
   --app-catalogBrandBarBackground: #ffffff01;
-  --app-catalogBackground: #f5fbf7;
+  --app-catalogBackground: #f7fbf9;
 
   --app-primaryText: #0c2822;
   --app-lightText: #82f7d8;
@@ -65,7 +65,7 @@ html {
   --app-productCardStockBackgroundSecondary: #f59e0b33;
   --app-productCardStockText: #f59e0b;
   --app-productCardStockTextSecondary: #f59e0b;
-  --app-productCardImageBackground: #ffffff0d;
+  --app-productCardImageBackground: #e8ecef;
   --app-productCardImageBackgroundSecondary: #00000099;
   --app-productCardPriceText: #ffffff80;
   --app-catalogAssuranceIcon: #006856;
