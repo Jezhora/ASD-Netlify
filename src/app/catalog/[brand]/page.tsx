@@ -1,8 +1,6 @@
 import { notFound } from 'next/navigation';
 
 import { CatalogAssurance } from '@/widgets/catalog-assurance/CatalogAssurance';
-import { CatalogBrandBar } from '@/widgets/catalog-brand-bar/CatalogBrandBar';
-import { CatalogHero } from '@/widgets/catalog-hero/CatalogHero';
 import {
   catalogBrands,
   getCatalogBrand,
@@ -45,9 +43,7 @@ export default async function CatalogBrandPage({
   const query = (Array.isArray(oem) ? oem[0] : oem)?.trim() ?? '';
 
   return (
-    <main className="bg-appCatalogBackground flex flex-1 flex-col">
-      <CatalogHero content={page.hero} />
-      <CatalogBrandBar activeId={brand} />
+    <>
       <CatalogResults
         group={page.group}
         query={query}
@@ -57,6 +53,6 @@ export default async function CatalogBrandPage({
         query={query}
       />
       <CatalogAssurance />
-    </main>
+    </>
   );
 }

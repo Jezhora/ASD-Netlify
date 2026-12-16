@@ -8,7 +8,7 @@ type ProductDetailsOriginProps = {
 
 export function ProductDetailsOrigin({ product }: ProductDetailsOriginProps) {
   return (
-    <p className="text-appFooterTabletText lg:text-appCatalogText flex items-center gap-3 text-sm leading-5">
+    <div className="text-appFooterTabletText lg:text-appCatalogText flex items-center gap-3 text-sm leading-5">
       <Earth
         aria-hidden="true"
         className="text-appCatalogAssuranceIcon size-5"
@@ -17,6 +17,6 @@ export function ProductDetailsOrigin({ product }: ProductDetailsOriginProps) {
         <span className="hidden lg:inline">{productDetailsLabels.country} </span>
         <span className="font-normal lg:font-semibold">{product.origin}</span>
       </div>
-    </p>
+    </div>
   );
 }
