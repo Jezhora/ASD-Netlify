@@ -1,7 +1,7 @@
 import { PAGES } from '@/shared/config/pages-url.config';
 
 export const cabinetContent = {
-  imageSrc: '/backgrounds/heroBg.png',
+  imageSrc: '/backgrounds/heroHomeNight.jpg',
   title: 'Оформи заказ всего в пару кликов из личного кабинета',
   description:
     'Управляйте поставками сельхозтехники онлайн: быстрый повтор заказов по OEM, персональные оптовые цены, резервирование на складе и отслеживание доставки в реальном времени.',

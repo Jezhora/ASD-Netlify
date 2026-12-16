@@ -40,7 +40,6 @@ const catalogHeroShared = {
   eyebrow: 'Поиск запчастей в каталоге',
   searchLabel: 'Найти в каталоге',
   searchFieldLabel: 'Номер запчасти или OEM',
-  imageSrc: '/backgrounds/catalogHeroBg.png',
   deliveryLabel: 'Доставка по всей России',
   oemLabel: 'Подбор по OEM номеру',
   note: 'Большой ассортимент уже в наличии на наших складах.',
@@ -58,6 +57,7 @@ type CatalogBrandInput = {
   stockLabel: string;
   searchExample: string;
   searchPath: string;
+  imageSrc: string;
   pageTitle: string;
   pageDescription: string;
 };
@@ -78,7 +78,7 @@ function createCatalogBrand(brand: CatalogBrandInput): CatalogBrandPage {
       searchLabel: catalogHeroShared.searchLabel,
       searchFieldLabel: catalogHeroShared.searchFieldLabel,
       searchPath: brand.searchPath,
-      imageSrc: catalogHeroShared.imageSrc,
+      imageSrc: brand.imageSrc,
       breadcrumbs: [
         ...catalogBreadcrumbParents,
         { id: 'brand', label: brand.breadcrumb },
@@ -100,6 +100,7 @@ export const catalogBrands = {
     stockLabel: 'Более 35,000 позиций Claas',
     searchExample: '0001472530',
     searchPath: PAGES.CLAAS,
+    imageSrc: '/backgrounds/catalogClaas.jpg',
     pageTitle: 'Каталог запчастей Claas',
     pageDescription:
       'Поиск запчастей Claas по номеру и OEM. Прямые поставки запчастей из Европы.',
@@ -111,6 +112,7 @@ export const catalogBrands = {
     stockLabel: 'Более 24,000 позиций John Deere',
     searchExample: 'RE504836',
     searchPath: PAGES.JOHN_DEERE,
+    imageSrc: '/backgrounds/catalogJohnDeere.jpg',
     pageTitle: 'Каталог запчастей John Deere',
     pageDescription:
       'Поиск запчастей John Deere по номеру и OEM. Прямые поставки запчастей из Европы и США.',

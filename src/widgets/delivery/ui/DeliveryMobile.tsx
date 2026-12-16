@@ -11,7 +11,7 @@ export function DeliveryMobile() {
         alt=""
         fill
         sizes="(min-width: 768px) 0px, 100vw"
-        className="object-cover object-center"
+        className="object-cover object-right"
       />
       <div
         aria-hidden="true"

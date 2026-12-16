@@ -4,7 +4,7 @@ export const heroContent = {
   subtitle: 'Прямые поставки в сжатые сроки.',
   searchPlaceholder: 'Введите OEM номер (напр. 0000755860, RE504836)',
   searchLabel: 'Найти запчасть',
-  imageSrc: '/backgrounds/heroBg.png',
+  imageSrc: '/backgrounds/heroHomeNight.jpg',
 } as const;
 
 export const heroHighlights = [
@@ -23,7 +23,7 @@ export const heroTabletContent = {
   title: 'Claas John Deere',
   subtitle:
     'Прямые поставки в сжатые сроки с гарантией заводского регламента качества для бесперебойной полевой работы.',
-  imageSrc: '/backgrounds/heroBgTablet.png',
+  imageSrc: '/backgrounds/heroHomeNight.jpg',
 } as const;
 
 export const heroMobileContent = {
@@ -34,5 +34,5 @@ export const heroMobileContent = {
     'Прямые поставки от производителей в сжатые сроки для комбайнов и тракторов.',
   searchLabel: 'Поиск по OEM или названию детали',
   searchPlaceholder: '0000755860, RE504836...',
-  imageSrc: '/backgrounds/heroBgTablet.png',
+  imageSrc: '/backgrounds/heroHomeNight.jpg',
 } as const;

@@ -16,7 +16,7 @@ export function CatalogHero({ content }: CatalogHeroProps) {
         fill
         loading="eager"
         sizes="(min-width: 1280px) 1280px, 100vw"
-        className="object-cover object-center md:object-right"
+        className="object-cover object-right"
       />
       <div
         aria-hidden="true"

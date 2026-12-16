@@ -4,7 +4,7 @@ export const deliveryContent = {
   title: 'Бесплатная доставка по всей России',
   description:
     'Оперативно доставляем оригинальные запчасти и проверенные аналоги Claas и John Deere прямо в ваше хозяйство или до терминала ТК без задержек в посевной и уборочный сезоны.',
-  imageSrc: '/backgrounds/deliveryBg.png',
+  imageSrc: '/backgrounds/paymentDeliveryHeroLogo.jpg',
   catalogLabel: 'Перейти в каталог запчастей',
   catalogHref: PAGES.CLAAS,
 } as const;
@@ -29,7 +29,7 @@ export const deliveryTabletContent = {
   titleLines: ['Бесплатная доставка', 'по всей России'],
   description:
     'Оперативная экспресс-доставка без задержек в посевной и уборочный сезоны. Мы понимаем цену каждого часа простоя техники в поле, поэтому обеспечиваем отгрузку в день заявки.',
-  imageSrc: '/backgrounds/deliveryTabletBg.png',
+  imageSrc: deliveryContent.imageSrc,
   catalogLabel: deliveryContent.catalogLabel,
   catalogHref: deliveryContent.catalogHref,
 } as const;
