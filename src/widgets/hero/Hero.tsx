@@ -22,12 +22,10 @@ export function Hero() {
           aria-hidden="true"
           className="absolute inset-0 [background-image:var(--app-heroGradientSecondary)]"
         />
-        <div className="max-w-page relative z-10 mx-auto flex w-full flex-col items-center gap-6">
+        <div className="max-w-page relative z-10 mx-auto flex w-full flex-col items-center">
           <HeroContent />
-          <div className="z-10 flex w-full justify-center pb-12">
-            <HeroScrollButton />
-          </div>
         </div>
+        <HeroScrollButton />
       </section>
       <HeroTablet />
       <HeroMobile />
