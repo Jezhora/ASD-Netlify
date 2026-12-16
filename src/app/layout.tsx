@@ -34,7 +34,7 @@ export default function RootLayout({
         )}
       >
         <ReactQueryProvider>
-          <div className="max-w-page mx-auto flex min-h-dvh w-full flex-col">
+          <div className="flex min-h-dvh w-full flex-col">
             <Header />
             {children}
             <Footer />

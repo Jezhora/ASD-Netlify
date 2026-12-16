@@ -5,7 +5,7 @@ import { DeliveryMobileContent } from './index';
 
 export function DeliveryMobile() {
   return (
-    <section className="relative flex overflow-hidden px-4 py-9 md:hidden">
+    <section className="relative flex w-full overflow-hidden md:hidden">
       <Image
         src={deliveryMobileContent.imageSrc}
         alt=""
@@ -17,7 +17,9 @@ export function DeliveryMobile() {
         aria-hidden="true"
         className="absolute inset-0 [background-image:var(--app-deliveryGradientTertiary)]"
       />
-      <DeliveryMobileContent />
+      <div className="max-w-page relative z-10 mx-auto w-full px-4 py-9">
+        <DeliveryMobileContent />
+      </div>
     </section>
   );
 }

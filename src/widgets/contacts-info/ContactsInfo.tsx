@@ -7,7 +7,7 @@ import {
 
 export function ContactsInfo() {
   return (
-    <section className="bg-appCatalogBackground relative flex flex-col gap-6 px-4 pt-8 pb-12 md:gap-8 md:px-20 md:pt-10 md:pb-16 lg:px-16 lg:pt-12 lg:pb-20">
+    <section className="bg-appCatalogBackground max-w-page relative mx-auto flex w-full flex-col gap-6 px-4 pt-8 pb-12 md:gap-8 md:px-20 md:pt-10 md:pb-16 lg:px-16 lg:pt-12 lg:pb-20">
       <ContactsInfoHeader />
       <div className="grid items-start gap-4 lg:grid-cols-[minmax(0,1.4fr)_minmax(18rem,26rem)] lg:items-stretch lg:gap-6">
         <div className="order-1 lg:col-start-1 lg:row-start-1">

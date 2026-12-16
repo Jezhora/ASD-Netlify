@@ -6,12 +6,12 @@ import { DeliveryContent, DeliveryMobile, DeliveryTablet } from './ui';
 export function Delivery() {
   return (
     <>
-      <section className="relative hidden min-h-136 items-center overflow-hidden px-8 py-24 lg:flex">
+      <section className="relative hidden min-h-136 w-full items-center overflow-hidden lg:flex">
         <Image
           src={deliveryContent.imageSrc}
           alt=""
           fill
-          sizes="(max-width: 1023px) 0px, (min-width: 1280px) 1280px, 100vw"
+          sizes="(max-width: 1023px) 0px, 100vw"
           className="object-cover object-right"
         />
         <div
@@ -19,7 +19,9 @@ export function Delivery() {
           className="bg-appSecondary absolute inset-0 opacity-20"
         />
         <div className="absolute inset-0 [background-image:var(--app-deliveryGradientSecondary)]" />
-        <DeliveryContent />
+        <div className="max-w-page relative z-10 mx-auto w-full px-8 py-24">
+          <DeliveryContent />
+        </div>
       </section>
       <DeliveryTablet />
       <DeliveryMobile />

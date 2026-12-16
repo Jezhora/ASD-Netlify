@@ -8,7 +8,7 @@ type CatalogResultsProps = {
 
 export function CatalogResults({ group, query }: CatalogResultsProps) {
   return (
-    <section className="bg-transparent px-4 pt-8 pb-3 md:px-20 lg:px-16">
+    <section className="max-w-page mx-auto w-full bg-transparent px-4 pt-8 pb-3 md:px-20 lg:px-16">
       <div className="border-appBorderTabletSecondary flex flex-col gap-0.5 border-b pb-4">
         <CatalogResultsTitle>
           {catalogResultsContent.title(query, group)}

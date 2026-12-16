@@ -5,7 +5,7 @@ import { HeroTabletContent } from './HeroTabletContent';
 
 export function HeroTablet() {
   return (
-    <section className="relative hidden min-h-136 items-center overflow-hidden px-16 py-8 md:flex lg:hidden">
+    <section className="relative hidden min-h-136 w-full items-center overflow-hidden md:flex lg:hidden">
       <Image
         src={heroTabletContent.imageSrc}
         alt=""
@@ -19,7 +19,9 @@ export function HeroTablet() {
       />
       <div className="absolute inset-0 [background-image:var(--app-heroGradientTertiary)]" />
       <div className="absolute inset-0 [background-image:var(--app-heroGradientQuaternary)]" />
-      <HeroTabletContent />
+      <div className="max-w-page relative z-10 mx-auto w-full px-16 py-8">
+        <HeroTabletContent />
+      </div>
     </section>
   );
 }

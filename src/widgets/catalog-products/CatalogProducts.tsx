@@ -11,7 +11,7 @@ export function CatalogProducts({ brand, query }: CatalogProductsProps) {
   const products = filterCatalogProducts(getCatalogProducts(brand), query);
 
   return (
-    <section className="bg-transparent px-4 py-6 md:px-20 md:py-8 lg:px-16">
+    <section className="max-w-page mx-auto w-full bg-transparent px-4 py-6 md:px-20 md:py-8 lg:px-16">
       {products.length > 0 ? (
         <CatalogProductGrid products={products} />
       ) : (

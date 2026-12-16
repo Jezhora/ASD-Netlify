@@ -11,7 +11,7 @@ import {
 
 export function PaymentDelivery() {
   return (
-    <div className="relative z-10 flex flex-col gap-8 px-4 pt-8 pb-16 md:gap-10 md:px-20 md:pt-10 md:pb-20 lg:gap-14 lg:px-16 lg:pt-12 lg:pb-24">
+    <div className="max-w-page relative z-10 mx-auto flex w-full flex-col gap-8 px-4 pt-8 pb-16 md:gap-10 md:px-20 md:pt-10 md:pb-20 lg:gap-14 lg:px-16 lg:pt-12 lg:pb-24">
       <PaymentDeliveryNav />
       <div className="grid items-stretch gap-4 lg:grid-cols-2 lg:gap-6">
         <PaymentDeliveryTerms

@@ -10,7 +10,7 @@ export function PopularProducts() {
     <>
       <section
         id="popular-products"
-        className="hidden flex-col gap-10 px-8 lg:flex"
+        className="max-w-page mx-auto hidden w-full flex-col gap-10 px-8 lg:flex"
       >
         <PopularProductsHeader />
         <PopularProductsGrid />

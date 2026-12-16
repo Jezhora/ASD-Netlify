@@ -15,11 +15,13 @@ import {
 
 export function Footer() {
   return (
-    <footer className="bg-appTertiary text-textFooter mt-auto text-sm leading-5.5">
+    <footer className="bg-appTertiary text-textFooter mt-auto w-full text-sm leading-5.5">
       <div className="bg-appFooterBg text-appFooterMobileText md:hidden">
-        <FooterMobile />
+        <div className="max-w-page mx-auto w-full">
+          <FooterMobile />
+        </div>
       </div>
-      <div className="hidden px-4 py-8 lg:block lg:px-8 lg:py-16">
+      <div className="max-w-page mx-auto hidden w-full px-4 py-8 lg:block lg:px-8 lg:py-16">
         <div className="lg:border-appBorderFooter grid gap-10 lg:grid-cols-4 lg:gap-8 lg:border-b lg:pb-12">
           <FooterBrand description={footerBrand.description} />
           {footerColumns.map((column) => (
@@ -39,7 +41,9 @@ export function Footer() {
         </div>
       </div>
       <div className="bg-appFooterBg text-appFooterTabletText hidden text-xs leading-4 md:block lg:hidden">
-        <FooterTablet />
+        <div className="max-w-page mx-auto w-full">
+          <FooterTablet />
+        </div>
       </div>
     </footer>
   );

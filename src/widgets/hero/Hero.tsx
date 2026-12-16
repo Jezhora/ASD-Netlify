@@ -8,23 +8,25 @@ export function Hero() {
     <>
       <section
         id="hero"
-        className="relative hidden w-full flex-col items-center justify-center gap-6 overflow-hidden lg:flex"
+        className="relative hidden w-full flex-col items-center justify-center overflow-hidden lg:flex"
       >
         <Image
           src={heroContent.imageSrc}
           alt=""
           fill
           loading="eager"
-          sizes="(min-width: 1280px) 1280px, 100vw"
+          sizes="(max-width: 1023px) 0px, 100vw"
           className="object-cover"
         />
         <div
           aria-hidden="true"
           className="absolute inset-0 [background-image:var(--app-heroGradientSecondary)]"
         />
-        <HeroContent />
-        <div className="z-10 flex w-full justify-center pb-12">
-          <HeroScrollButton />
+        <div className="max-w-page relative z-10 mx-auto flex w-full flex-col items-center gap-6">
+          <HeroContent />
+          <div className="z-10 flex w-full justify-center pb-12">
+            <HeroScrollButton />
+          </div>
         </div>
       </section>
       <HeroTablet />

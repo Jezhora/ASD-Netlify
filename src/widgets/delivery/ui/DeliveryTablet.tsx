@@ -5,7 +5,7 @@ import { DeliveryTabletContent } from './index';
 
 export function DeliveryTablet() {
   return (
-    <section className="relative hidden min-h-136 items-center overflow-hidden px-20 py-20 md:flex lg:hidden">
+    <section className="relative hidden min-h-136 w-full items-center overflow-hidden md:flex lg:hidden">
       <Image
         src={deliveryTabletContent.imageSrc}
         alt=""
@@ -18,7 +18,9 @@ export function DeliveryTablet() {
         className="absolute inset-0 [background-image:var(--app-deliveryGradient)]"
       />
       <div className="bg-appItemBackground absolute inset-0" />
-      <DeliveryTabletContent />
+      <div className="max-w-page relative z-10 mx-auto w-full px-20 py-20">
+        <DeliveryTabletContent />
+      </div>
     </section>
   );
 }

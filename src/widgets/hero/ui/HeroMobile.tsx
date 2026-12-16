@@ -18,7 +18,9 @@ export function HeroMobile() {
         aria-hidden="true"
         className="bg-appTertiary absolute inset-0 opacity-50"
       />
-      <HeroMobileContent />
+      <div className="max-w-page relative z-10 mx-auto w-full">
+        <HeroMobileContent />
+      </div>
     </section>
   );
 }
